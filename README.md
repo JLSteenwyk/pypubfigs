@@ -23,7 +23,6 @@
         <a href="https://lbesson.mit-license.org/" alt="License">
             <img src="https://img.shields.io/badge/License-MIT-blue.svg">
         </a>
-        <br />
         <a href="https://github.com/JLSteenwyk/pypubfigs/actions/workflows/python-tests.yml">
             <img src="https://img.shields.io/badge/Python-3.12%20%7C%203.13%20%7C%203.14%20%7C%203.15-blue" alt="Supported Python versions: 3.12, 3.13, 3.14, and 3.15">
         </a>
