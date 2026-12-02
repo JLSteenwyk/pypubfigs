@@ -1,15 +1,31 @@
 <p align="center">
     <img src="https://raw.githubusercontent.com/JLSteenwyk/pypubfigs/refs/heads/main/pypubfigs_logo.png" alt="Logo" width="400">
     <p align="center">
-        <a href="https://github.com/jlsteenwyk/pypubfigs/graphs/contributors" alt="Contributors">
-            <img src="https://img.shields.io/github/contributors/jlsteenwyk/pypubfigs">
+        <a href="https://github.com/JLSteenwyk/pypubfigs/actions" alt="Build">
+            <img src="https://img.shields.io/github/actions/workflow/status/JLSteenwyk/pypubfigs/python-tests.yml?branch=main">
+        </a>
+        <a href="https://codecov.io/gh/jlsteenwyk/pypubfigs" alt="Coverage">
+          <img src="https://codecov.io/gh/jlsteenwyk/pypubfigs/branch/main/graph/badge.svg">
+        </a>
+        <a href="https://github.com/JLSteenwyk/pypubfigs/graphs/contributors" alt="Contributors">
+            <img src="https://img.shields.io/github/contributors/JLSteenwyk/pypubfigs">
         </a>
         <a href="https://bsky.app/profile/jlsteenwyk.bsky.social" target="_blank" rel="noopener noreferrer">
           <img src="https://img.shields.io/badge/Bluesky-0285FF?logo=bluesky&logoColor=fff">
         </a>
+        <a href="https://x.com/jlsteenwyk" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.shields.io/badge/%40jlsteenwyk-000?logo=x&amp;logoColor=fff" alt="@jlsteenwyk on X">
+        </a>
         <br />
+        <a href="https://pepy.tech/badge/pypubfigs">
+          <img src="https://static.pepy.tech/personalized-badge/pypubfigs?period=total&units=international_system&left_color=grey&right_color=blue&left_text=PyPi%20Downloads">
+        </a>
         <a href="https://lbesson.mit-license.org/" alt="License">
             <img src="https://img.shields.io/badge/License-MIT-blue.svg">
+        </a>
+        <br />
+        <a href="https://github.com/JLSteenwyk/pypubfigs/actions/workflows/python-tests.yml">
+            <img src="https://img.shields.io/badge/Python-3.12%20%7C%203.13%20%7C%203.14%20%7C%203.15-blue" alt="Supported Python versions: 3.12, 3.13, 3.14, and 3.15">
         </a>
         <a href="https://journals.asm.org/doi/10.1128/MRA.00871-21">
           <img src="https://zenodo.org/badge/DOI/10.1128/MRA.00871-21.svg">
@@ -30,8 +46,7 @@ If you found pypubfigs helpful, please cite: *ggpubfigs: Colorblind-Friendly Col
 [Table of Hex Codes](#table-of-hex-codes)<br />
 [Themes](#themes)<br />
 [FAQ](#faq)<br />
-[Change Log](#change-log)<br />
-[Versioning](VERSIONING.md)<br />
+[Change Log](CHANGELOG.md)<br />
 [Acknowledgements](#acknowledgements)
 
 ---
@@ -40,6 +55,7 @@ If you found pypubfigs helpful, please cite: *ggpubfigs: Colorblind-Friendly Col
 ```bash
 pip install pypubfigs
 ```
+pypubfigs requires Python 3.12 or newer.
 
 ---
 
@@ -152,17 +168,7 @@ Yes. Submissions are encouraged. Please reach out via [Bluesky](https://bsky.app
 ---
 
 ## Change Log
-### 1.1.3 (2026-02-24)
-- Added new palettes: `tableau_ten`, `glasbey_twelve`, `viridis_eight`, and `cividis_eight`.
-- Updated README palette table and usage examples.
-- Added tests for palette and theme behavior.
-
-### 1.1.2
-- Strengthened theme/grid behavior consistency.
-- Expanded automated tests.
-
-### 1.1.1 and earlier
-- Initial release series for Python parity with ggpubfigs themes and palettes.
+See [CHANGELOG.md](CHANGELOG.md). Release steps are in [RELEASE.md](RELEASE.md).
 
 ---
 
