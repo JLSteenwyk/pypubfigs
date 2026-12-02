@@ -1,2 +1,7 @@
-matplotlib==3.10.1
-seaborn==0.13.2
+# Runtime dependencies
+matplotlib>=3.8.0
+seaborn>=0.12.2
+
+# Test dependencies
+pytest>=8.1.1
+pytest-cov
