@@ -4,6 +4,8 @@ pypubfigs follows [semantic versioning](https://semver.org/): major versions for
 
 ## Unreleased
 
+## 1.2.0
+
 - pypubfigs now requires Python 3.12 or newer and is tested on Python 3.12–3.15.
 
 ## 1.1.3
